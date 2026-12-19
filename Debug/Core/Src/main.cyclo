@@ -1,0 +1,15 @@
+../Core/Src/main.c:98:13:enviar	3
+../Core/Src/main.c:117:13:executar_comando	14
+../Core/Src/main.c:192:13:processar_i2c	9
+../Core/Src/main.c:241:5:main	4
+../Core/Src/main.c:299:6:SystemClock_Config	4
+../Core/Src/main.c:349:13:MX_I2C1_Init	4
+../Core/Src/main.c:397:13:MX_USART2_UART_Init	2
+../Core/Src/main.c:432:13:MX_GPIO_Init	1
+../Core/Src/main.c:468:6:HAL_UART_RxCpltCallback	8
+../Core/Src/main.c:497:6:HAL_UART_TxCpltCallback	2
+../Core/Src/main.c:504:6:HAL_I2C_MasterTxCpltCallback	4
+../Core/Src/main.c:517:6:HAL_I2C_MasterRxCpltCallback	3
+../Core/Src/main.c:527:6:HAL_I2C_ErrorCallback	2
+../Core/Src/main.c:534:6:HAL_UART_ErrorCallback	2
+../Core/Src/main.c:547:6:Error_Handler	1
